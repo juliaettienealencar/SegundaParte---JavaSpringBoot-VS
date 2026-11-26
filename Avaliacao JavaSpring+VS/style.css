@@ -1,0 +1,82 @@
+/* style.css */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fonte moderna */
+    background-color: #e0f7fa; /* Fundo azul bebê claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff; /* Fundo branco para o container */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    color: #0277bd; /* Azul bebê mais escuro para o título */
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    color: #546e7a; /* Azul acinzentado para as labels */
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="number"] {
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 2px solid #b3e5fc; /* Borda azul bebê claro */
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s; /* Transição suave na borda */
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    outline: none;
+    border-color: #81d4fa; /* Borda azul bebê mais intensa no foco */
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s; /* Transição suave no fundo */
+}
+
+button[type="button"] {
+    background-color: #81d4fa; /* Fundo azul bebê médio para o botão de imagem */
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+button[type="button"]:hover {
+    background-color: #4fc3f7; /* Tom mais escuro no hover */
+}
+
+button[type="submit"] {
+    background-color: #0277bd; /* Fundo azul bebê escuro para o botão salvar */
+    color: #ffffff;
+}
+
+button[type="submit"]:hover {
+    background-color: #01579b; /* Tom mais escuro no hover */
+}
